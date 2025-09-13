@@ -1,0 +1,29 @@
+{
+  // https://nuxt.com/docs/guide/concepts/typescript
+  "files": [],
+  "references": [
+    {
+      "path": "./.nuxt/tsconfig.app.json"
+    },
+    {
+      "path": "./.nuxt/tsconfig.server.json"
+    },
+    {
+      "path": "./.nuxt/tsconfig.shared.json"
+    },
+    {
+      "path": "./.nuxt/tsconfig.node.json"
+    }
+  ],
+  "compilerOptions": {
+    "paths": {
+      // Dòng này báo cho TypeScript:
+      // "Khi thấy import từ '@landing/ui', hãy nhìn thẳng vào file mã nguồn
+      // 'index.ts' trong gói 'ui' để tìm kiểu dữ liệu."
+      "@landing/ui": ["../../packages/ui/src/index.ts"],
+
+      // Dòng này để hỗ trợ deep import (ví dụ: @landing/ui/shared)
+      "@landing/ui/*": ["../../packages/ui/src/*"]
+    }
+  }
+}

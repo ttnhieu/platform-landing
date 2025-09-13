@@ -1,0 +1,7 @@
+// import MyButton from "@/components/MyButton.vue";
+
+// export { MyButton };
+export * from "./shared";
+export * from "./entities";
+export * from "./features";
+export * from "./widgets";

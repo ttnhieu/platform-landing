@@ -1,0 +1,20 @@
+{
+  "name": "platform-landing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "pnpm -r build",
+    "storybook": "pnpm --filter @landing/ui storybook",
+    "dev:ui:watch": "pnpm --filter @landing/ui dev",
+    "dev:app-base": "pnpm --filter base-landing dev",
+    "dev:base": "concurrently \"pnpm:dev:ui:watch\" \"pnpm:dev:app-base\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.1",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
